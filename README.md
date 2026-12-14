@@ -3,14 +3,20 @@ Links to all designs featured in (cite paper)
 
 ASMI CUB: 
 <br>
+<br>
 Filmetrics CUB:
+<br>
 <br>
 UV-Vis CUB:
 <br>
+<br>
 Photocuring CUB:
+<br>
 <br>
 POLAR CUB: 
 <br>
-Raman Cub: 
+<br>
+Raman CUB: 
+<br>
 <br>
 CubOS Operating System: 
