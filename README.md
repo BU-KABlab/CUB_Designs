@@ -13,7 +13,7 @@ UV-Vis CUB:
 Photocuring CUB:
 <br>
 <br>
-POLAR CUB: 
+[Polar CUB](https://github.com/BU-KABlab/polar-bear)
 <br>
 <br>
 Raman CUB: 
