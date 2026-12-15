@@ -19,4 +19,4 @@ Photocuring CUB:
 Raman CUB: 
 <br>
 <br>
-CubOS Operating System: [CubOS](https://github.com/Ursa-Laboratories/CubOS)
+[CubOS](https://github.com/Ursa-Laboratories/CubOS)
